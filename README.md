@@ -86,6 +86,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [Pima Indians Diabetes Dataset](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) - Tabular clinical data for diabetes risk prediction.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) - WHO's gateway to health-related statistics for its 194 Member States.
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org/global-health-data-exchange) - Comprehensive catalog of surveys, censuses, vital statistics, and other health-related data.
+- [Longevity World Cup](https://longevityworldcup.com/) - Public longevity competition dataset with participant-submitted biological-age results, biomarker records, athlete profiles, proof links, placements, crowd-age fields, and a JSON API for healthspan analytics.
 
 ---
 
