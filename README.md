@@ -86,6 +86,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [Pima Indians Diabetes Dataset](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) - Tabular clinical data for diabetes risk prediction.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) - WHO's gateway to health-related statistics for its 194 Member States.
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org/global-health-data-exchange) - Comprehensive catalog of surveys, censuses, vital statistics, and other health-related data.
+- [Seed Oil Tracker Open Data](https://seedoiltracker.com/open-data) - Seed-oil/PUFA grades and cooking-oil data for 512 US restaurant chains, CC BY 4.0, CSV/JSON + free API.
 
 ---
 
