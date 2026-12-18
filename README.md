@@ -66,6 +66,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [MedMCQA](https://huggingface.co/datasets/openlifescienceai/medmcqa) - 194k+ medical entrance exam MCQs covering 21 subjects and 2.4k healthcare topics. High-quality AIIMS & NEET PG questions (HuggingFace, 2026).
 - [Medical Medicine Dataset](https://huggingface.co/datasets/darkknight25/medical_medicine_dataset) - Comprehensive drug information: 700 medications with therapeutic uses, side effects, and descriptions for medical chatbots and clinical decision support (HuggingFace, 2026).
 - [MedFit Dataset](https://huggingface.co/datasets/mlx-community/medfit-dataset) - 6,444 healthcare Q&A pairs designed for fine-tuning medical chatbot language models (HuggingFace, 2026).
+- [FDA MAUDE classification benchmark](https://github.com/GridlineGPU/fda-maude-classification-benchmark) - Splits and gold labels for coding FDA MAUDE medical device adverse event reports into four fields, built from openFDA public-domain data.
 
 ## 📋 Clinical Cases & Multimodal Data
 
