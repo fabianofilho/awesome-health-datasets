@@ -87,6 +87,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [Pima Indians Diabetes Dataset](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) - Tabular clinical data for diabetes risk prediction.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) - WHO's gateway to health-related statistics for its 194 Member States.
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org/global-health-data-exchange) - Comprehensive catalog of surveys, censuses, vital statistics, and other health-related data.
+- [Health Vietnam Open Knowledge & Registry](https://github.com/healthvietnam/healthvietnam.com) - CC-BY-4.0 clinical & public health reference covering 134,700+ Vietnam medical and 5,900+ BHYT facilities, 60 clinical calculators, 52 health quizzes, and Methodology Centers across 8+ languages with Remote MCP and Zenodo archive ([doi:10.5281/zenodo.25181432](https://doi.org/10.5281/zenodo.25181432)).
 
 ---
 
