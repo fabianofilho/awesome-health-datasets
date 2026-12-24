@@ -87,6 +87,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [Pima Indians Diabetes Dataset](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) - Tabular clinical data for diabetes risk prediction.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) - WHO's gateway to health-related statistics for its 194 Member States.
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org/global-health-data-exchange) - Comprehensive catalog of surveys, censuses, vital statistics, and other health-related data.
+- [T-Compare US Telehealth Price Index](https://www.t-compare.com/data) - Verified December 2026 cash-pay prices for 54 U.S. online telehealth clinics (114 rows) across TRT, enclomiphene, sermorelin and GLP-1 weight-loss programs, with source URLs and check dates (CSV and JSON, CC BY 4.0, Zenodo DOI [10.5281/zenodo.25399713](https://doi.org/10.5281/zenodo.25399713)).
 
 ---
 
