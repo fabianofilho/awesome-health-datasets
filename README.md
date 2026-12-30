@@ -11,6 +11,7 @@ A curated list of open datasets in Healthcare, Medical Imaging, Clinical Data, a
 - [PSG-IPA (PolySomnoGraphic Inter-scorer Performance Assessment)](https://physionet.org/content/psg-ipa/1.0.0/) - Polysomnography database with expert annotations for sleep and cognitive impairment assessment. v1.0.0 (2026).
 - [MIMIC-III-Ext-Notes](https://physionet.org/content/mimic-iii-ext-notes/1.0.0/) - Extended clinical notes from MIMIC-III critical care database. v1.0.0 (2026).
 - [MIMIC-III-Ext-PPG](https://physionet.org/content/mimic-iii-ext-ppg/1.0.0/) - PPG (photoplethysmography) benchmark dataset for cardiorespiratory analysis from MIMIC-III. v1.0.0 (2026).
+- [SI ↔ US Clinical Laboratory Unit Conversion Factors](https://github.com/yudyx75401811-alt/si-us-lab-unit-factors) - Open MIT CSV/JSON reference dataset of 60 IUPAC/IFCC/WHO clinical laboratory unit conversion constants with browser-local zero-tracking converters at [MedScreenBridge](https://medscreenbridge.com/methodology). (2026).
 
 ## 🩻 Medical Imaging & Radiology
 
